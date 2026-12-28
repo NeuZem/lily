@@ -6,7 +6,7 @@ Lily sits at the top of your screen. Point at it to see your music, tasks and fi
 
 ![Lily open on a Windows desktop: a song is playing with its lyrics, and the glowing liquid edge moves with the beat](pictures/music.webp)
 
-> **Coming soon to the Microsoft Store**, for Windows 11.
+> **Coming soon to the Microsoft Store**, for Windows 10 and 11.
 
 ## What Lily does
 
