@@ -13,13 +13,17 @@ Lily sits at the top of your screen. Point at it to see your music, tasks and fi
 ### Music and lyrics
 See what's playing, with its art, buttons and lyrics that follow the song. It works with Spotify, browsers and any player that shows up in Windows' own media controls. The liquid edge moves with the beat.
 
-### Four liquids
-Choose Lily, Water, Honey or Lava. Each one moves, drips and splashes in its own way.
+### Five liquids, three moods
+Choose Lily, Water, Honey, Pearl or Lava. Each one moves, drips and splashes in its own way. Then pick how lively it is: Calm, Alive or Wild.
 
-![Choosing between the four liquids, with Lava selected](pictures/liquid.webp)
+![Choosing a mood and one of the five liquids, with Alive and Pearl selected](pictures/liquid.webp)
 
 ### Focus timer
-The notch fills with liquid and drains as time passes. While you focus, Lily holds back the notifications it shows, and tells you afterwards what came in.
+Pull the notch down, and a drop stretches after your pointer: the further, the more minutes. Let go, and the timer starts.
+
+![The notch is pulled down until the drop says 25 minutes, then let go, and the timer starts](pictures/pull.webp)
+
+The notch fills with liquid that drains as time passes. While you focus, Lily holds back the notifications it shows, and tells you afterwards what came in.
 
 ![The focus timer, partly filled with red liquid, showing 16:21 left](pictures/focus.webp)
 
@@ -27,6 +31,11 @@ The notch fills with liquid and drains as time passes. While you focus, Lily hol
 Every task hangs as a drop. Click it when it's done, and it falls and splashes. Type "Call Ravi at 5" and Lily reminds you at five.
 
 ![Three tasks hanging as drops in the open notch](pictures/tasks.webp)
+
+### Reminders that stay in sight
+A reminder you missed, a finished timer or the notifications Lily held back hang from the notch as drops, until you've dealt with them. Point at a drop to read it.
+
+![A drop hanging from the notch says: Call Ravi about the invoice, was for 4:15 PM](pictures/drops.webp)
 
 ### File shelf
 Drag files onto the notch to park them, then drag them out where you need them. Lily only remembers where they are. It never moves or deletes them.
@@ -71,4 +80,4 @@ More advanced features and tools are planned for future updates, and the price m
 
 ---
 
-© 2026 NeuZem. All rights reserved. The song and artist in the pictures are made up.
+© 2026 NeuZem. All rights reserved. The song, artist, tasks and files in the pictures are made up.
